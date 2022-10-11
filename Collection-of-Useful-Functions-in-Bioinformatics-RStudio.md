@@ -4,13 +4,13 @@ Original Article **:** https://nate9389.tistory.com/2156
 
 ---
 
-**1.** Overview [\[Body\]](#footnote_link_67_50)
+**1.** Overview 
 
-**2.** 벡터 및 행렬 연산 [\[본문\]](#footnote_link_67_51)
+**2.** Vector and Matrix Operations 
 
-**3.** gsub 이용 [\[본문\]](#footnote_link_67_52)
+**3.** gsub Use 
 
-**4.** 통계 분석 [\[본문\]](#footnote_link_67_53)
+**4.** Statistical Analysis
 
 **5.** ensembl\_gene\_id, gene\_symbol, ensembl\_peptide\_id 등의 변환 [\[본문\]](#footnote_link_67_54)
 
